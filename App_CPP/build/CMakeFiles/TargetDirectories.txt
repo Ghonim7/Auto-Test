@@ -1,0 +1,5 @@
+C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/CMakeFiles/InjectorPro.dir
+C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/CMakeFiles/edit_cache.dir
+C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/CMakeFiles/InjectorPro_autogen_timestamp_deps.dir
+C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/CMakeFiles/InjectorPro_autogen.dir

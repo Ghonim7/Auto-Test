@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "InjectorPro",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "InjectorPro::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InjectorPro-Debug-63f21a835733367585c1.json",
+					"name" : "InjectorPro",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "InjectorPro_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InjectorPro_autogen-Debug-c9a890e8fea491d1e0dd.json",
+					"name" : "InjectorPro_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "InjectorPro_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-InjectorPro_autogen_timestamp_deps-Debug-c8e4df86ad78df35e904.json",
+					"name" : "InjectorPro_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/out/build/x64-Debug",
+		"source" : "C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 8
+	}
+}

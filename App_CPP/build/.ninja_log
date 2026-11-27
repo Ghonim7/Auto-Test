@@ -1,0 +1,30 @@
+# ninja log v6
+628	5026	8174402885042870	CMakeFiles/InjectorPro.dir/src/PresetStore.cpp.obj	439d670ad3f595f7
+42	565	8174402883451041	InjectorPro_autogen/timestamp	ed6ca631858c8b23
+621	4810	8174402884969105	CMakeFiles/InjectorPro.dir/src/InjectorDatabase.cpp.obj	ce270a17471b0972
+593	4674	8174402884700630	CMakeFiles/InjectorPro.dir/src/Paths.cpp.obj	841adf0efd5d3219
+42	565	8174402883451041	InjectorPro_autogen/mocs_compilation.cpp	ed6ca631858c8b23
+608	4489	8174402884855438	CMakeFiles/InjectorPro.dir/src/CylinderGauge.cpp.obj	f437da471aeaa436
+42	565	8174402883451041	C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/InjectorPro_autogen/timestamp	ed6ca631858c8b23
+648	4237	8174402885239647	CMakeFiles/InjectorPro.dir/src/SerialLink.cpp.obj	2a4fe779b2c549e2
+42	565	8174402883451041	C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/InjectorPro_autogen/mocs_compilation.cpp	ed6ca631858c8b23
+655	4211	8174402885325182	CMakeFiles/InjectorPro.dir/src/ModePicker.cpp.obj	8db7701148d1a7a7
+614	4756	8174402884904373	CMakeFiles/InjectorPro.dir/src/ScopeWidget.cpp.obj	7aa0cad44bf02972
+601	4791	8174402884790316	CMakeFiles/InjectorPro.dir/src/AppSettings.cpp.obj	3b808d953078f818
+635	4852	8174402885123108	CMakeFiles/InjectorPro.dir/src/SessionLogger.cpp.obj	2be25661eed84a5
+586	4997	8174402884603509	CMakeFiles/InjectorPro.dir/src/I18n.cpp.obj	6e7f37ed6878ce5a
+4240	4854	8174402921177487	CMakeFiles/InjectorPro.dir/app.rc.res	e83da6bc3984362f
+669	6004	8174402885457931	CMakeFiles/InjectorPro.dir/src/Dashboard_coils.cpp.obj	258043c789f7ac76
+641	4896	8174402885188251	CMakeFiles/InjectorPro.dir/src/DeviceSimulator.cpp.obj	d5aa6b7db73f8272
+572	4964	8174402884486098	CMakeFiles/InjectorPro.dir/InjectorPro_autogen/mocs_compilation.cpp.obj	d18489978ec675a2
+580	5046	8174402884544375	CMakeFiles/InjectorPro.dir/src/main.cpp.obj	e0684dae4b60c350
+682	5768	8174402885601706	CMakeFiles/InjectorPro.dir/src/Dashboard_logic.cpp.obj	a5c26dacfcbc1cab
+662	6316	8174402885386011	CMakeFiles/InjectorPro.dir/src/Dashboard_ui.cpp.obj	a49b77d0dfc008ec
+676	6499	8174402885522690	CMakeFiles/InjectorPro.dir/src/Dashboard_profiles.cpp.obj	ced8a802baa09ea
+690	7008	8174402885659426	CMakeFiles/InjectorPro.dir/src/Dashboard_report.cpp.obj	931dd350ee303948
+4214	7589	8174402920928158	CMakeFiles/InjectorPro.dir/src/Dashboard_theme.cpp.obj	b97eabbeb29d007b
+7590	7789	8174402954606047	Auto Test.exe	7d9994e199d4d1f5
+96	345	8174412987579765	InjectorPro_autogen/timestamp	ed6ca631858c8b23
+96	345	8174412987579765	InjectorPro_autogen/mocs_compilation.cpp	ed6ca631858c8b23
+96	345	8174412987579765	C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/InjectorPro_autogen/timestamp	ed6ca631858c8b23
+96	345	8174412987579765	C:/Users/Ghonim/Downloads/Auto test 0.1/InjectorPro_CPP_Version/App_CPP/build/InjectorPro_autogen/mocs_compilation.cpp	ed6ca631858c8b23

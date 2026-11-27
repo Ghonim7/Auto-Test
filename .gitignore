@@ -1,0 +1,6 @@
+
+.vs/
+*.ipch
+build/
+dist/
+out/
